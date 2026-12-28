@@ -18,8 +18,6 @@ U.S. citizen based in San Jose, CA. No sponsorship needed.
 - [Model Reliability on Small, Imbalanced Data](https://github.com/ShengPeiWilliam/bayesian-prior-sensitivity): Three Bayesian priors on subsamples of 20 to 189 rows. Positive-case count, not sample size, decides when estimates can be trusted.
 - [Energy Load Forecasting: Sampling Cost vs. Accuracy](https://github.com/ShengPeiWilliam/energy-consumption-forecasting): XGBoost across three city zones. Sampling stable zones every 20 to 30 minutes cuts sensor and storage costs by 50% to 67% for under 1 point of MAPE.
 
-More projects on my [portfolio](https://william-chen.vercel.app/).
-
 ---
 ### Experience
 
