@@ -16,7 +16,7 @@ U.S. citizen based in San Jose, CA. No sponsorship needed.
 - [Ad Campaign A/B Test: Statistical vs. Business Significance](https://github.com/ShengPeiWilliam/marketing-ab-testing): The lift across 588K users is statistically significant but practically negligible, until you look at who saw the most ads and when: the most-exposed 4% converted at 17.2% vs. 1.9%.
 - [Citi Bike Demand Drivers by Rider Segment](https://github.com/ShengPeiWilliam/citibike-aws-pipeline): Bayesian structural time series on 1,065 days of trips. Members and casual riders respond to temperature alike, but working days split them by 1,000 rides a day.
 - [Model Reliability on Small, Imbalanced Data](https://github.com/ShengPeiWilliam/bayesian-prior-sensitivity): Three Bayesian priors on subsamples of 20 to 189 rows. Positive-case count, not sample size, decides when estimates can be trusted.
-- [Energy Load Forecasting: Sampling Cost vs. Accuracy](https://github.com/ShengPeiWilliam/energy-consumption-forecasting): XGBoost across three city zones. Sampling stable zones every 20 to 30 minutes cuts sensor and storage costs by 50% to 67% for only 1 to 2 points of MAPE.
+- [Energy Load Forecasting: Sampling Cost vs. Accuracy](https://github.com/ShengPeiWilliam/energy-consumption-forecasting): XGBoost across three city zones. Sampling stable zones every 20 to 30 minutes cuts sensor and storage costs by 50% to 67% for under 1 point of MAPE.
 
 More projects on my [portfolio](https://william-chen.vercel.app/).
 
